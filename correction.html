@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Correction - Virtual Inclusive Learning</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex flex-col min-h-screen text-gray-800">
+
+<header class="bg-blue-800 text-white p-6 text-center">
+    <h1 class="text-3xl font-bold">Virtual Inclusive Learning System</h1>
+    <p class="mt-2">Accessible education for students with disabilities.</p>
+</header>
+
+<nav class="bg-blue-900">
+    <ul class="flex flex-col md:flex-row justify-center items-center 
+               space-y-4 md:space-y-0 md:space-x-16 py-4 text-lg">
+
+        <li><a href="index.html"
+               class="text-white hover:text-yellow-300 visited:text-purple-300">
+               Home</a></li>
+
+        <li><a href="login.html"
+               class="text-white hover:text-yellow-300 visited:text-purple-300">
+               Login</a></li>
+
+        <li><a href="dashboard.html"
+               class="text-white hover:text-yellow-300 visited:text-purple-300">
+               Dashboard</a></li>
+
+        <li><a href="correction.html"
+               class="text-white underline underline-offset-4 font-semibold">
+               Data Correction</a></li>
+    </ul>
+</nav>
+
+<main class="flex-grow p-6">
+
+<div class="max-w-2xl mx-auto bg-white p-8 rounded shadow">
+
+    <h2 class="text-2xl font-semibold mb-6">Update Your Information</h2>
+
+    <form action="dashboard.html" method="post">
+
+        <div class="mb-4">
+            <label for="fullname" class="block font-medium mb-1">
+                Full Name
+            </label>
+            <input type="text" id="fullname" name="fullname"
+                   class="w-full border p-2 rounded focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <div class="mb-4">
+            <label for="email" class="block font-medium mb-1">
+                Email Address
+            </label>
+            <input type="email" id="email" name="email"
+                   class="w-full border p-2 rounded focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <div class="mb-4">
+            <label for="location" class="block font-medium mb-1">
+                Current Location
+            </label>
+            <select id="location" name="location"
+                    class="w-full border p-2 rounded focus:ring-2 focus:ring-blue-500">
+                <option value="home">Home</option>
+                <option value="hospital">Hospital</option>
+                <option value="campus">Campus</option>
+            </select>
+        </div>
+
+        <div class="mb-6">
+            <label for="reason" class="block font-medium mb-1">
+                Reason for Virtual Attendance
+            </label>
+            <textarea id="reason" name="reason" rows="4"
+                      class="w-full border p-2 rounded focus:ring-2 focus:ring-blue-500"></textarea>
+        </div>
+
+        <button type="submit"
+                class="w-full bg-blue-800 text-white py-2 rounded hover:bg-blue-700 focus:ring-2 focus:ring-blue-500">
+            Update Information
+        </button>
+
+    </form>
+
+</div>
+
+</main>
+
+<footer class="bg-blue-800 text-white text-center p-4">
+    © 2026 Virtual Inclusive Learning System
+</footer>
+
+</body>
+</html>
